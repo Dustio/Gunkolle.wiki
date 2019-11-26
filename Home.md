@@ -32,6 +32,8 @@ Echelon1: A dummy t-doll
 
 Echelon2: A dummy t-doll
 
+**Important:** Unstable network connections can mess the map up because it heavily relies on sleep.
+
 ***
 
 **5_4_friendly** - **Corpse dragging off.** Deploys daily friend echelons
