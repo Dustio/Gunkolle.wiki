@@ -70,49 +70,13 @@ Echelon1: DPS + buffers
 
 ***
 
-**E2_C3_60crates** - **Corpse dragging off.** Farm 60 crates for Singularity event.
+**Orphan_60Stars** - **Corpse dragging off.** Farm 60 Stars for event.
 
-Echelon1: A dummy t-doll
-
-**Important:** Because of how maps are displayed in the event, you must enter Promotion III the first time while the script is running.
-
-***
-
-**E1_A2_Thunder** - **Corpse dragging off.** **StrokeII must be the last map you played.** Farm for Thunder.
-
-Echelon1: DPS, and a handgun if you need a buffer
-
-***
-
-**E1_C4_MP7** - **Corpse dragging off.** **Do not zoom out the map.** **IgnitionIV must be the last map you played.** Farm for MP7. 
-
-Echelon1: DPS + 1 or 2 handguns
-
-Echelon2: DPS + 1 or 2 handguns
-
-Echelon3: A dummy t-doll
-
-***
-
-**E2_C4_416eq** - **PromotionIV must be the last map you played.** Farm for 416 Equip.
-
-Echelon1: DPS + 3 handguns + tank (M16A1)
+Echelon1: DPS
 
 Echelon2: DPS
 
-Echelon3: A dummy t-doll
-
-I recommend using AR15 mod and G11, with Jill, Contender, and MK23 buffs
-
-***
-
-**E3_1_57** - **Corpse dragging off.** **Last Resort I must be the last map you played.** Farm Five-Seven.
-
-Echelon1: DPS + 2 handguns. or 2 DPS + 1 or 2 handguns
-
-Echelon2: A dummy t-doll
-
-I recommend using M4A1 mod and/or AR15 mod
+Echelon3: DPS
 
 ***
 
