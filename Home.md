@@ -1,7 +1,5 @@
 # Setting Up
 
-https://github.com/dice4321/Gunkolle/wiki
-
 https://github.com/EchoControl/Gunkolle/wiki
 
 # Gui
@@ -18,6 +16,8 @@ Corpse dragging off - used in specific maps (look below).
 
 **Important:** All maps need to be zoomed out all the way before running the script, unless the said otherwise below.
 
+**Important:** Unstable network connections can cause some maps to stop working.
+
 ***
 
 **0_2** - Farm xp and cores.
@@ -33,10 +33,6 @@ Echelon2: DPS 2 with ammo only.
 Echelon1: A dummy t-doll.
 
 Echelon2: A dummy t-doll.
-
-**Important:** Unstable network connections can mess the map up because it heavily relies on sleep.
-
-**4_6_fast** - Same as above, but no planning mode. Needs more testing.
 
 ***
 
@@ -70,7 +66,7 @@ Echelon1: 5 dolls to level in L formation.
 
 Echelon1: DPS without ammo in slot 1 or 2 + buffers.
 
-Echelon2: DPS with ammo only in slot 1 or 2.
+Echelon2: DPS with ammo only.
 
 ***
 
