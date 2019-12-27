@@ -86,4 +86,11 @@ Echelon3: DPS.
 
 ***
 
+**Dinergates** - **Corpse dragging off.** Farm for Px4 (2 battles at a time).
+
+Echelon1: DPS. (ZAS+M16 works well for repairs)
+
+Echelon2: A dummy t-doll.
+
+***
 
