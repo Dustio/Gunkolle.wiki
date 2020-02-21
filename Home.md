@@ -80,13 +80,13 @@ Echelon1: DPS + buffers.
 
 ***
 
-**E1B1_Crates** - **Corpse dragging off.** Farm crates and/or Mk12.
+**E1B1_Crates** - **Corpse dragging off.** Farm crates and/or Mk12. This must be the last map you entered for the pics to match.
 
 Echelon1: DPS + buffer.
 
 ***
 
-**E3_9_Python** - **Corpse dragging off.** Farm for Python.
+**E3_9_Python** - **Corpse dragging off.** Farm for Python. This must be the last map you entered for the pics to match.
 
 Echelon1: RF + HG squad + firepower fairy, use L formation or sideways d.
 
