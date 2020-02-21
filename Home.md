@@ -50,13 +50,15 @@ Echelon1: A dummy t-doll.
 
 ***
 
-**6_3N** - Farm equipment using two Zas (look up a guide on how to set up).
+**8_1N** - Farm equipment using two Zas (look up a guide on how to set up).
 
 Echelon1: Zas without ammo - with max affection, and 4 dolls to level.
 
 Echelon2: Zas with ammo - with max affection - and is unlocked (careful not to retire).
 
-**6_3N_airstrike** - **Corpse dragging off.** Kill with skill level 10 airstrike fairy until fairy command is low.
+Echelon3: A dummy t-doll.
+
+**8_1N_airstrike** - **Corpse dragging off.** Kill with airstrike fairy skill until fairy command is low.
 
 Echelon1: 5 dolls to level in L formation.
 
@@ -76,21 +78,23 @@ Echelon1: DPS + buffers.
 
 ***
 
-**Orphan_60Stars** - **Corpse dragging off.** Farm 60 Stars for event.
+**E1B1_Crates** - **Corpse dragging off.** Farm crates and/or Mk12.
 
-Echelon1: DPS.
-
-Echelon2: DPS.
-
-Echelon3: DPS.
+Echelon1: DPS + buffer.
 
 ***
 
-**Dinergates** - **Corpse dragging off.** Farm for Px4 (2 battles at a time).
+**E3_9_Python** - **Corpse dragging off.** Farm for Python.
 
-Echelon1: DPS. (ZAS+M16 works well for repairs)
+Echelon1: RF + HG squad + firepower fairy, use L formation or sideways d.
 
 Echelon2: A dummy t-doll.
+
+Echelon3: A dummy t-doll.
+
+**Important:** May need to manually repair handguns.
+
+There are other routes you can try; corpse dragging is possible too.
 
 ***
 
