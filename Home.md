@@ -86,6 +86,14 @@ Echelon1: DPS + buffer.
 
 ***
 
+**E1_10_M870** - **Corpse dragging off.** Farm for M870. This must be the last map you entered for the pics to match.
+
+Echelon1: RF DPS + 2 or 3 HG.
+
+Echelon2: A dummy t-doll.
+
+***
+
 **E3_9_Python** - **Corpse dragging off.** Farm for Python. This must be the last map you entered for the pics to match.
 
 Echelon1: RF + HG squad + firepower fairy, use L formation or sideways d.
