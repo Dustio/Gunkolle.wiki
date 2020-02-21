@@ -70,6 +70,8 @@ Echelon1: DPS without ammo in slot 1 or 2 + buffers.
 
 Echelon2: DPS with ammo only.
 
+Echelon3: A dummy t-doll.
+
 ***
 
 **10_4Ecdo** - **Corpse dragging off.** Farm cores.
