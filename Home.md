@@ -80,31 +80,9 @@ Echelon1: DPS + buffers.
 
 ***
 
-**E1B1_Crates** - **Corpse dragging off.** Farm crates and/or Mk12. This must be the last map you entered for the pics to match.
+**EmptyHouse** - **Corpse dragging off.** Farm coins/medals. Might need to replace the pic "EmptyHouse" to click on map.
 
-Echelon1: DPS + buffer.
-
-***
-
-**E1_10_M870** - **Corpse dragging off.** Farm for M870. This must be the last map you entered for the pics to match.
-
-Echelon1: RF DPS + 2 or 3 HG.
-
-Echelon2: A dummy t-doll.
-
-***
-
-**E3_9_Python** - **Corpse dragging off.** Farm for Python. This must be the last map you entered for the pics to match.
-
-Echelon1: RF + HG squad + firepower fairy, use L formation or sideways d.
-
-Echelon2: A dummy t-doll.
-
-Echelon3: A dummy t-doll.
-
-**Important:** May need to manually repair handguns.
-
-There are other routes you can try; corpse dragging is possible too.
+Echelon1: DPS.
 
 ***
 
