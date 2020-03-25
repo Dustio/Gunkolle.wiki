@@ -80,7 +80,7 @@ Echelon1: DPS + buffers.
 
 ***
 
-**EmptyHouse** - **Corpse dragging off.** Farm coins/medals. Might need to replace the pic "EmptyHouse" to click on map.
+**EmptyHouse** - **Corpse dragging off.** Farm coins/medals. Event page is zoomed out and to the left. Might need to replace the pic "EmptyHouse" to click on map.
 
 Echelon1: DPS.
 
