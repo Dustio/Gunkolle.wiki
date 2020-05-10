@@ -80,6 +80,17 @@ Echelon1: DPS + buffers.
 
 ***
 
+**11_5** - Farm xp and cores.
+
+Echelon1: DPS + buffers + fairy.
+
+Echelon2: DPS with ammo only.
+
+Echelon3: A dummy t-doll.
+
+
+***
+
 **E1_1** - **Corpse dragging off.** Farm crowns/medals.
 
 Echelon1: DPS.
