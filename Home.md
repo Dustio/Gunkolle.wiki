@@ -32,7 +32,7 @@ Echelon2: DPS 2 with ammo only.
 
 Echelon1: A dummy t-doll.
 
-Echelon2: A dummy t-doll.
+Echelon2: A dummy t-doll. Currently must have command fairy equipped on this echelon.
 
 ***
 
@@ -88,26 +88,4 @@ Echelon2: DPS with ammo only.
 
 Echelon3: A dummy t-doll.
 
-
-***
-
-**E1_1** - **Corpse dragging off.** Farm crowns/medals.
-
-Echelon1: DPS.
-
-***
-
-**E1_2** - **Corpse dragging off.** Farm crowns/medals.
-
-Echelon1: DPS.
-
-***
-
-**E2_1** - **Corpse dragging off.** Farm medals.
-
-Echelon1: DPS.
-
-Echelon2: DPS.
-
-Echelon3: A dummy t-doll.
 ***
