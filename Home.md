@@ -78,6 +78,10 @@ Echelon3: A dummy tdoll.
 
 Echelon1: DPS + buffers.
 
+Echelon2: A dummy tdoll.
+
+Echelon3: A dummy tdoll.
+
 ***
 
 **11_5** - Farm xp and cores.
