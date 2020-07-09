@@ -16,6 +16,8 @@ Corpse dragging off - used in specific maps (look below).
 
 **Important:** Unstable network connections and slow computers can cause some maps to stop working.
 
+**Isomer Maps:** Zoom out all the way on the event page. Then line up the map you are running to the far right side of the page. The position should stay the same after entering the map once.
+
 ***
 
 **0_2** - Farm xp and cores.
@@ -91,5 +93,33 @@ Echelon1: DPS + buffers + fairy.
 Echelon2: DPS with ammo only.
 
 Echelon3: A dummy tdoll.
+
+***
+
+**!Illusory_Peace_III_EX!** - **!This map uses a few non-random clicks because the node hit-boxes are pixel perfect. Do not use outside of daily!** **Corpse dragging off.**
+
+Echelon1: A dummy tdoll.
+
+***
+
+**Faith_of_Blood_II_EX** - **Corpse dragging off.** Farm for P22.
+
+Echelon1: DPS + buffers + fairy.
+
+Echelon2: A dummy tdoll.
+
+***
+
+**Wolf_and_Owl_II** - **Corpse dragging off.** Farm for X95.
+
+Echelon1: DPS + buffers + fairy.
+
+Echelon2: A dummy tdoll.
+
+***
+
+**Shark_and_Sea_I_EX** - **Corpse dragging off.** Farm for UKM-2000.
+
+Echelon1: DPS + buffers + fairy.
 
 ***
