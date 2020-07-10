@@ -98,7 +98,7 @@ Echelon3: A dummy tdoll.
 
 **!Illusory_Peace_III_EX!** - **!This map uses a few non-random clicks because the node hit-boxes are pixel perfect. Do not use outside of daily!** **Corpse dragging off.**
 
-Echelon1: A dummy tdoll.
+Echelon1: A dummy tdoll. Currently must have command fairy equipped on this echelon.
 
 ***
 
